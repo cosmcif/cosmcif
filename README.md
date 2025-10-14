@@ -13,9 +13,9 @@ Check out my [website](https://cosmcif.github.io/), I promise it's cool
 
 🎨 **Raytracer** in C++ for the raytracing competition [[repo](https://github.com/cosmcif/raytracer) / [results](https://www.pdf.inf.usi.ch/rendering_competition/2023/)]
 
-🐡 **JourneyTales** - the best travel social media [[repo](https://gitlab.com/usi-si-oss/teaching/projects-showcase/sa4/team-4-pufferfish) / [website](https://pufferfish.sa4.usi.ch/)]
+🐡 **JourneyTales** - the best travel social media [[repo](https://gitlab.com/usi-si-oss/teaching/projects-showcase/sa4/team-4-pufferfish)]
 
-🤝 **HandShake** - the coolest messaging app [[repo](https://github.com/ogs-at-usi/handshake) / [website](https://handshakeapp.ch/)]
+🤝 **HandShake** - the coolest messaging app [[repo](https://github.com/ogs-at-usi/handshake)]
 
 ## Hackathons
 🐬 **Finn** - Junction Helsinki 2023 [[repo](https://github.com/CuremateJunction/frontend)]
