@@ -2,7 +2,8 @@
 # hello im sofi
 ### currently working on: 
 - surviving at ETH zurich
-- a cool project: [.ceol](https://github.com/TerryCavanagh/boscaceoil) to [.mxl](https://github.com/musescore/MuseScore) converter [[repo private for now](https://github.com/cosmcif/ceoil-to-musescore)] 
+- a cool project: [.ceol](https://github.com/TerryCavanagh/boscaceoil) to [.mxl](https://github.com/musescore/MuseScore) converter in C++ [[repo private for now](https://github.com/cosmcif/ceoil-to-musescore)]
+- another cool project: fashion design app in Kotlin [repo private for now](https://github.com/cosmcif/fashion-app/)
 
 i make **music**, **games**, i like **cryptography** and **graphics** and **quantum** and i love cooking [cookbook repo](https://github.com/cosmcif/cookbook)
 
