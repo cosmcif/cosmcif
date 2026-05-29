@@ -1,11 +1,10 @@
 ![virus-goyang2](https://github.com/cosmcif/cosmcif/assets/75504103/ea86410b-27e9-4027-ba44-792f1b6e0586) 
 # hello im sofi
 ### currently working on: 
-- my master's degree
+- my master's degree at ETH Zurich and [VIScon](https://viscon.ethz.ch/)
 
-i make **music**, **games**, i like **cryptography** and **computer graphics** and **quantum** and i love [cooking](https://cosmcif.github.io/cookbook.html)
+i study **computer graphics** and **information security**, i make **music** and **games**, and i love [my website](https://cosmcif.github.io/) and [cooking](https://cosmcif.github.io/cookbook.html)
 
-Check out my [website](https://cosmcif.github.io/), I promise it's cool
 ## Projects
 ### ETH Zurich
 🧲 **Polar Collapse** - dungeon crawler roguelike with magnet based combat [[game on itch.io](https://roscvit.itch.io/polar-collapse) / [course page](https://gtc.inf.ethz.ch/education/game-programming-laboratory.html)]
