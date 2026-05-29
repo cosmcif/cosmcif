@@ -1,28 +1,32 @@
 ![virus-goyang2](https://github.com/cosmcif/cosmcif/assets/75504103/ea86410b-27e9-4027-ba44-792f1b6e0586) 
 # hello im sofi
 ### currently working on: 
-- surviving at ETH zurich
-- a cool project: [.ceol](https://github.com/TerryCavanagh/boscaceoil) to [.mxl](https://github.com/musescore/MuseScore) converter in C++ [[repo private for now](https://github.com/cosmcif/ceoil-to-musescore)]
-- another cool project: fashion design app in Kotlin [[repo private for now](https://github.com/cosmcif/fashion-app/)]
+- my master's degree
 
-i make **music**, **games**, i like **cryptography** and **graphics** and **quantum** and i love cooking [cookbook repo](https://github.com/cosmcif/cookbook)
+i make **music**, **games**, i like **cryptography** and **computer graphics** and **quantum** and i love [cooking](https://cosmcif.github.io/cookbook.html)
 
 Check out my [website](https://cosmcif.github.io/), I promise it's cool
 ## Projects
+### ETH Zurich
+🧲 **Polar Collapse** - dungeon crawler roguelike with magnet based combat [[game on itch.io](https://roscvit.itch.io/polar-collapse) / [course page](https://gtc.inf.ethz.ch/education/game-programming-laboratory.html)]
+
+💃 **Dance Dance VR** - VR rhythm game using TADA meshes, SMPL-X models and AIST++ motion data [[repo](https://github.com/mixed-reality-project/project) / [course page](https://cvg.ethz.ch/lectures/Mixed-Reality/)] 
+
+### USI Lugano
 🌾 **A Strange Loop in the Quantum Turing Machine** - my bachelor project on free will [[repo](https://github.com/cosmcif/bachelor-project/)]
 
-🎨 **Raytracer** in C++ for the raytracing competition [[repo](https://github.com/cosmcif/raytracer) / [results](https://www.pdf.inf.usi.ch/rendering_competition/2023/)]
+🎨 **Raytracer** in C++ for the raytracing competition [[repo](https://github.com/cosmcif/raytracer) / [results](https://www.pdf.inf.usi.ch/rendering_competition/2023/) / [course page](https://search.usi.ch/it/corsi/35270752/computer-graphics)]
 
-🐡 **JourneyTales** - the best travel social media [[repo](https://gitlab.com/usi-si-oss/teaching/projects-showcase/sa4/team-4-pufferfish)]
+🐡 **JourneyTales** - the best travel social media [[repo](https://gitlab.com/usi-si-oss/teaching/projects-showcase/sa4/team-4-pufferfish) / [course page](https://search.usi.ch/en/courses/35275451/software-atelier-4-software-engineering-project)]
 
-🤝 **HandShake** - the coolest messaging app [[repo](https://github.com/ogs-at-usi/handshake)]
+🤝 **HandShake** - the coolest messaging app [[repo](https://github.com/ogs-at-usi/handshake) / [course page](https://search.usi.ch/it/corsi/35265709/software-atelier-3-the-web)]
 
-## Hackathons
+### Hackathons
 🐬 **Finn** - Junction Helsinki 2023 [[repo](https://github.com/CuremateJunction/frontend)]
 
 ⚙️ **Quantum Hardware Education Challenge** - Womanium Quantum Hackathon 2022 [[repo](https://github.com/cosmcif/Quantum-Hardware-Education-Challenge---QWorld)]
 
-## Videogames
+### Videogames / High school projects
 🎂 Alice and Bob use QKD to plan Eve's surprise birthday party [[game](https://cosmcif.itch.io/qkd)]
 
 🌿 Esame di maturità - Shor vs RSA [[game](https://github.com/cosmcif/esame-maturita)]
