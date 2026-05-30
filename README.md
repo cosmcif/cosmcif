@@ -9,7 +9,7 @@ i study **computer graphics** and **information security**, i make **music** and
 ### ETH Zurich
 🧲 **Polar Collapse** - dungeon crawler roguelike with magnet based combat [[game on itch.io](https://roscvit.itch.io/polar-collapse) / [course page](https://gtc.inf.ethz.ch/education/game-programming-laboratory.html)]
 
-💃 **Dance Dance VR** - VR rhythm game using TADA meshes, SMPL-X models and AIST++ motion data [[repo](https://github.com/mixed-reality-project/project) / [course page](https://cvg.ethz.ch/lectures/Mixed-Reality/)] 
+💃 **Dance Dance VR** - VR rhythm game using TADA meshes, SMPL-X models and AIST++ motion data [[repo](https://github.com/MixedRealityETHZ/Human_Avatar_in_VR) / [course page](https://cvg.ethz.ch/lectures/Mixed-Reality/)] 
 
 ### USI Lugano
 🌾 **A Strange Loop in the Quantum Turing Machine** - my bachelor project on free will [[repo](https://github.com/cosmcif/bachelor-project/)]
